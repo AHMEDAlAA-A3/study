@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>رحلة المهندسة آلاء 📐❤️</title>
+    <title>رحلة دكتورة الأسنان آلاء 🦷❤️</title>
     <!-- خط عربي ناعم وأنيق لمظهر عصري مريح للعين -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,7 +41,7 @@
             overflow-x: hidden;
         }
 
-        /* شبكة هندسية ناعمة متناسقة مع الهوية الهندسية */
+        /* شبكة طبية ناعمة متناسقة مع الهوية الطبية */
         body::before {
             content: "";
             position: fixed;
@@ -204,7 +204,7 @@
             gap: 16px;
         }
 
-        /* بطاقة البداية البارزة مع إطار صورة المهندسة */
+        /* بطاقة البداية البارزة مع إطار صورة دكتورة الأسنان */
         .hero-card {
             background: var(--card-bg);
             backdrop-filter: blur(20px);
@@ -231,7 +231,7 @@
             box-shadow: 0 4px 12px rgba(154, 85, 98, 0.08);
         }
 
-        .engineer-frame {
+        .dentist-frame {
             position: relative;
             width: 100%;
             max-width: 290px;
@@ -243,7 +243,7 @@
             box-shadow: 0 14px 28px rgba(154, 85, 98, 0.18);
         }
 
-        .engineer-photo {
+        .dentist-photo {
             width: 100%;
             aspect-ratio: 4 / 5;
             object-fit: cover;
@@ -252,7 +252,7 @@
             display: block;
         }
 
-        .engineer-caption {
+        .dentist-caption {
             margin-top: 8px;
             font-size: 0.82rem;
             font-weight: 700;
@@ -670,7 +670,7 @@
             font-variant-numeric: tabular-nums;
         }
 
-        /* مؤشر حلم الهندسة */
+        /* مؤشر حلم طب الأسنان */
         .progress-track {
             width: 100%;
             height: 15px;
@@ -812,20 +812,20 @@
     </div>
 
     <main class="app-container">
-        <!-- بطاقة الترحيب وإطار صورة المهندسة آلاء -->
+        <!-- بطاقة الترحيب وإطار صورة دكتورة الأسنان آلاء -->
         <header class="hero-card">
-            <div class="badge">📐 تالتة ثانوي • طريق الهندسة ✨</div>
+            <div class="badge">🦷 تالتة ثانوي • طريق طب الأسنان ✨</div>
 
-            <div class="engineer-frame">
-                <img src="ChatGPT Image Dec 4, 2026, 08_06_34 PM.jpg" alt="المهندسة آلاء" class="engineer-photo"
-                    onerror="this.onerror=null; this.src='https://placehold.co/600x750/ffe5ec/9a5562?text=%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D8%A9+%D8%A2%D9%84%D8%A7%D8%A1+%F0%9F%93%90';" />
-                <div class="engineer-caption">
-                    <span>👷🏻‍♀️</span>
-                    <span>رحله البشمهندسه آلاء ان شاءالله</span>
+            <div class="dentist-frame">
+                <img src="1.jpg" alt="دكتورة الأسنان آلاء" class="dentist-photo"
+                    onerror="this.onerror=null; this.src='https://placehold.co/600x750/ffe5ec/9a5562?text=دكتورة+أسنان+آلاء+🦷';" />
+                <div class="dentist-caption">
+                    <span>🦷</span>
+                    <span>رحلة دكتورة الأسنان آلاء إن شاء الله</span>
                 </div>
             </div>
 
-            <h1 class="hero-title">أهلاً يا مهندسة آلاء ❤️</h1>
+            <h1 class="hero-title">أهلاً يا دكتورة آلاء ❤️</h1>
             <p class="hero-subtitle">
                 خليكي فاكره وعارفه ان انا جمبك ف اي وقت وف اي مكان مهما كان فين انا ف ضهرك متقلقيش انا ديما معاكي
             </p>
@@ -942,10 +942,10 @@
             <div class="prayer-grid" id="prayerGrid"></div>
         </section>
 
-        <!-- 5. لوحة حلم الهندسة -->
-        <section class="glass-card" aria-label="تقدم حلم الهندسة">
+        <!-- 5. لوحة حلم طب الأسنان -->
+        <section class="glass-card" aria-label="تقدم حلم طب الأسنان">
             <div class="section-head">
-                <h2 class="section-title">🏛️ شحن طاقة الهندسة</h2>
+                <h2 class="section-title">🦷 شحن طاقة حلم طب الأسنان</h2>
             </div>
 
             <div class="progress-meta">
@@ -1016,8 +1016,8 @@
         let toastHideTimeout = null;
         let toastNextGapTimeout = null;
 
-        function enqueueNotification({tag, message, icon = "❤️", duration = 4500, systemNotify = false}) {
-            toastQueue.push({tag, message, icon, duration, systemNotify});
+        function enqueueNotification({ tag, message, icon = "❤️", duration = 4500, systemNotify = false }) {
+            toastQueue.push({ tag, message, icon, duration, systemNotify });
             processToastQueue();
         }
 
@@ -1036,7 +1036,7 @@
 
             if (current.systemNotify && "Notification" in window && Notification.permission === "granted") {
                 try {
-                    new Notification(current.tag, {body: current.message});
+                    new Notification(current.tag, { body: current.message });
                 } catch (e) { }
             }
 
@@ -1079,14 +1079,14 @@
 
         function requestBrowserNotifPermission() {
             if (!("Notification" in window)) {
-                enqueueNotification({tag: "تنبيه", message: "متصفحك لا يدعم إشعارات النظام، والإشعارات الداخلية شغالة تمام ❤️", icon: "ℹ️"});
+                enqueueNotification({ tag: "تنبيه", message: "متصفحك لا يدعم إشعارات النظام، والإشعارات الداخلية شغالة تمام ❤️", icon: "ℹ️" });
                 return;
             }
             Notification.requestPermission().then(perm => {
                 if (perm === "granted") {
-                    enqueueNotification({tag: "تم التفعيل", message: "تنبيهات الصلاة والتشجيع هتوصلك حتى لو فتحتي تاب تانية ✨", icon: "🔔"});
+                    enqueueNotification({ tag: "تم التفعيل", message: "تنبيهات الصلاة والتشجيع هتوصلك حتى لو فتحتي تاب تانية ✨", icon: "🔔" });
                 } else {
-                    enqueueNotification({tag: "إشعارات الموقع", message: "تمام يا حبيبتي، إشعارات الموقع العلوية شغالة من غير تداخل ❤️", icon: "❤️"});
+                    enqueueNotification({ tag: "إشعارات الموقع", message: "تمام يا حبيبتي، إشعارات الموقع العلوية شغالة من غير تداخل ❤️", icon: "❤️" });
                 }
             });
         }
@@ -1102,7 +1102,7 @@
 
         const studyLoveMessages = [
             "أنا بحبك أوي يا لولو وفخور بيكي جامد ❤️",
-            "ربنا معاكي ويكرمك ويفرح قلبك يا أحلى مهندسة ✨",
+            "ربنا معاكي ويكرمك ويفرح قلبك يا أحلى دكتورة أسنان ✨",
             "مجهودك ده كله شايفه ومقدره جداً يا لولو… كملي انا ف ظهرك يحبيبي 🤍",
             "خطوة كمان بتقربك من كليتك وحلمنا… ربنا يوفقك   🌸"
         ];
@@ -1156,13 +1156,13 @@
             Isha: "العشاء"
         };
 
-        let currentCoords = {lat: 30.94, lon: 31.86, label: "الشرقية، مصر"};
+        let currentCoords = { lat: 30.94, lon: 31.86, label: "الشرقية، مصر" };
         let todayTimings = {};
         const notifiedPrayersToday = new Set();
         let lastNotifiedDateKey = "";
 
-        function toRad(deg) {return (deg * Math.PI) / 180;}
-        function toDeg(rad) {return (rad * 180) / Math.PI;}
+        function toRad(deg) { return (deg * Math.PI) / 180; }
+        function toDeg(rad) { return (rad * 180) / Math.PI; }
 
         function normalizeHour(h) {
             return ((h % 24) + 24) % 24;
@@ -1200,7 +1200,7 @@
             const RA = toDeg(Math.atan2(Math.cos(e) * Math.sin(L), Math.cos(L))) / 15;
             const decl = toDeg(Math.asin(Math.sin(e) * Math.sin(L)));
             const EqT = q / 15 - normalizeHour(RA);
-            return {decl, EqT};
+            return { decl, EqT };
         }
 
         function computePrayerTimes(date, lat, lon) {
@@ -1209,23 +1209,23 @@
 
             function timeForAngle(angle, isMorning) {
                 const jd = jdBase + 0.5;
-                const {decl} = sunPosition(jd);
+                const { decl } = sunPosition(jd);
                 const cosH =
                     (-Math.sin(toRad(angle)) - Math.sin(toRad(lat)) * Math.sin(toRad(decl))) /
                     (Math.cos(toRad(lat)) * Math.cos(toRad(decl)));
                 if (cosH < -1 || cosH > 1) return null;
                 const H = toDeg(Math.acos(cosH)) / 15;
-                const {EqT} = sunPosition(jd - (isMorning ? H / 24 : -H / 24));
+                const { EqT } = sunPosition(jd - (isMorning ? H / 24 : -H / 24));
                 const transit = 12 - EqT + tzOffsetHours - lon / 15;
                 return isMorning ? transit - H : transit + H;
             }
 
-            const {EqT} = sunPosition(jdBase + 0.5);
+            const { EqT } = sunPosition(jdBase + 0.5);
             const dhuhr = 12 - EqT + tzOffsetHours - lon / 15 + 0.033;
             const fajr = timeForAngle(19.5, true);
             const isha = timeForAngle(17.5, false);
 
-            const {decl} = sunPosition(jdBase + 0.5);
+            const { decl } = sunPosition(jdBase + 0.5);
             const cotAsr = 1 + Math.tan(toRad(Math.abs(lat - decl)));
             const asrAngle = toDeg(Math.atan(1 / cotAsr));
             const sinAsr = Math.sin(toRad(asrAngle));
@@ -1291,7 +1291,7 @@
 
         function detectLocationPrayers() {
             if (!navigator.geolocation) {
-                enqueueNotification({tag: "مواقيت الصلاة", message: "تم ضبط المواقيت على التوقيت المحلي الحالي 🕌", icon: "🕌"});
+                enqueueNotification({ tag: "مواقيت الصلاة", message: "تم ضبط المواقيت على التوقيت المحلي الحالي 🕌", icon: "🕌" });
                 return;
             }
 
@@ -1303,13 +1303,13 @@
                         label: "موقعك الحالي"
                     };
                     refreshPrayerTimesDisplay();
-                    enqueueNotification({tag: "تم التحديث", message: "ظبطت مواقيت الصلاة على موقعك الحالي يا حبيبتي 🕌❤️", icon: "🕌"});
+                    enqueueNotification({ tag: "تم التحديث", message: "ظبطت مواقيت الصلاة على موقعك الحالي يا حبيبتي 🕌❤️", icon: "🕌" });
                 },
                 () => {
                     refreshPrayerTimesDisplay();
-                    enqueueNotification({tag: "مواقيت الصلاة", message: "المواقيت ظاهرة قدامك ومحدثة على تاريخ اليوم 🕌", icon: "🕌"});
+                    enqueueNotification({ tag: "مواقيت الصلاة", message: "المواقيت ظاهرة قدامك ومحدثة على تاريخ اليوم 🕌", icon: "🕌" });
                 },
-                {timeout: 6000}
+                { timeout: 6000 }
             );
         }
 
@@ -1320,13 +1320,13 @@
         let showTodayOnly = false;
 
         const defaultSubjects = [
-            {id: "arabic", name: "اللغة العربية", forToday: true, done: false},
-            {id: "english", name: "اللغة الإنجليزية", forToday: true, done: false},
-            {id: "second-lang", name: "اللغة الثانية", forToday: false, done: false},
-            {id: "physics", name: "الفيزياء", forToday: true, done: false},
-            {id: "chemistry", name: "الكيمياء", forToday: false, done: false},
-            {id: "biology", name: "الأحياء", forToday: false, done: false},
-            {id: "math", name: "الرياضيات (طريق الهندسة)", forToday: true, done: false}
+            { id: "arabic", name: "اللغة العربية", forToday: true, done: false },
+            { id: "english", name: "اللغة الإنجليزية", forToday: true, done: false },
+            { id: "second-lang", name: "اللغة الثانية", forToday: false, done: false },
+            { id: "physics", name: "الفيزياء", forToday: true, done: false },
+            { id: "chemistry", name: "الكيمياء", forToday: false, done: false },
+            { id: "biology", name: "الأحياء", forToday: false, done: false },
+            { id: "math", name: "الرياضيات", forToday: true, done: false }
         ];
 
         let subjects = [];
@@ -1379,8 +1379,8 @@
             renderSubjects();
 
             if (willComplete) {
-                incrementEngineeringProgress();
-                const praise = `عاش يا لولو! خلصتي "${sub.name}" بنجاح… أنا فخور بيكي أوي وربنا يكرمك وتدخلي هندسة ❤️📐`;
+                incrementDentistryProgress();
+                const praise = `عاش يا لولو! خلصتي "${sub.name}" بنجاح… أنا فخور بيكي أوي وربنا يكرمك وتدخلي كلية طب الأسنان ❤️🦷`;
                 const box = document.getElementById("subjectCelebration");
                 box.textContent = praise;
                 box.classList.add("show");
@@ -1433,17 +1433,17 @@
         }
 
         /* =========================================================
-           4. فحص المزاج + العداد + تقدم الهندسة
+           4. فحص المزاج + العداد + تقدم حلم طب الأسنان
         ========================================================= */
         const pepMessages = {
             energized: [
-                "طاقتك حلوة النهاردة يا آلاء! استغلي الحماس ده في أصعب جزء مستنيكي، وهتلاقيه أسهل مما تتخيلي ⚡📐",
+                "طاقتك حلوة النهاردة يا آلاء! استغلي الحماس ده في أصعب جزء مستنيكي، وهتلاقيه أسهل مما تتخيلي ⚡🦷",
                 "أنا مؤمن بيكي حتى في الأيام اللي إنتِ فيها مش مؤمنة بنفسك، وهفضل أفكرك قد إيه إنتِ قادرة لحد ما تصدقي ده بنفسك 🌸",
                 "بداية قوية زي دي بتفرق جداً… ركزي في هدف واحد وخلي الباقي على ربنا ✨"
             ],
             recharge: [
                 "خدي نفس عميق يا آلاء… شوية هدوء وكوباية شاي ملوكي من اللي بتحبيها هيرجعولك نشاطك من تاني بس فكري فيا بس .  🔋❤️",
-                " مش لازم تضغطي على نفسك أكتر من كده النهاردة؛ مجهودك جبار يا لولو، واللي مخلصش يخلص بكرة عادي وحلم الهندسة مستنيكي 🤍📐",
+                " مش لازم تضغطي على نفسك أكتر من كده النهاردة؛ مجهودك جبار يا لولو، واللي مخلصش يخلص بكرة عادي وحلم طب الأسنان مستنيكي 🤍🦷",
                 "حتى لو يومك مكنش أحسن حاجة، ده مش معناه إنك مش أحسن واحدة في اللي بتعمليه 💗",
                 "حتى في الأيام اللي مش بتكوني فيها في أحسن نسخة منك، هتفضلي في عيني شخص يستاهل كل الحب والفخر.",
                 "لو إنتِ شايفة إنك مش بتتقدمي، أنا شايف كل خطوة صغيرة بتعمليها ومقدرها جداً 🫶🏻",
@@ -1579,9 +1579,9 @@
         function onTimerComplete() {
             playGentleChime();
             if (selectedMinutes >= 25) {
-                incrementEngineeringProgress();
+                incrementDentistryProgress();
                 document.getElementById("sessionNote").textContent =
-                    "عاش يا مهندسة آلاء! خلصتي جلسة حلوة وشحنتي طاقة الهندسة أكتر ❤️";
+                    "عاش يا دكتورة  آلاء! خلصتي جلسة حلوة وشحنتي طاقة حلم طب الأسنان أكتر ❤️";
                 enqueueNotification({
                     tag: "خلصتي الجلسة ✨",
                     message: "أنا بحبك أوي يا لولو وفخور بيكي جامد… خدي نفسك واستعدي للي جاي ❤️",
@@ -1596,8 +1596,8 @@
             updateTimerUI();
         }
 
-        const STORAGE_KEY_SESSIONS = "alaa_eng_sessions_v1";
-        const STORAGE_KEY_GOAL = "alaa_eng_goal_v1";
+        const STORAGE_KEY_SESSIONS = "alaa_dentistry_sessions_v1";
+        const STORAGE_KEY_GOAL = "alaa_dentistry_goal_v1";
 
         function saveGoal() {
             localStorage.setItem(STORAGE_KEY_GOAL, document.getElementById("sessionGoal").value);
@@ -1610,7 +1610,7 @@
             renderProgress(count);
         }
 
-        function incrementEngineeringProgress() {
+        function incrementDentistryProgress() {
             const current = parseInt(localStorage.getItem(STORAGE_KEY_SESSIONS) || "0", 10);
             const next = current + 1;
             localStorage.setItem(STORAGE_KEY_SESSIONS, String(next));
@@ -1630,7 +1630,7 @@
 
         function spawnAmbientItems() {
             const layer = document.getElementById("ambientLayer");
-            const icons = ["❤️", "✨", "📐", "🌸", "🤍"];
+            const icons = ["❤️", "✨", "🦷", "🌸", "🤍"];
 
             setInterval(() => {
                 const item = document.createElement("div");
